@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; img-src 'self' data: blob: https://archive.org https://*.archive.org; style-src 'self'; script-src 'self' 'wasm-unsafe-eval'; font-src 'self'; connect-src 'self' https://archive.org https://*.archive.org; worker-src 'self' blob:; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>نصب اپ · مدرسه من</title>
+  <meta name="description" content="راهنمای نصب اپ مدرسه من روی اندروید، آیفون و کامپیوتر">
+  <meta name="theme-color" content="#0f766e">
+  <meta name="color-scheme" content="light dark">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand">
+          <span class="brand-logo">
+            <img src="icons/icon.svg" alt="" width="22" height="22">
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">نصب روی گوشی</span>
+            <span class="brand-sub">مدرسه من</span>
+          </span>
+        </div>
+        <div class="topbar-actions">
+          <a class="icon-btn" href="index.html" aria-label="بازگشت به اپ" title="بازگشت">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path fill="currentColor" d="M20 11H7.8l5.6-5.6L12 4l-8 8 8 8 1.4-1.4L7.8 13H20v-2z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <div class="container">
+      <div class="card">
+        <div class="block-head">
+          <h2 class="block-title">اپ را نصب کنید</h2>
+        </div>
+        <p class="doc-section">این اپ یک PWA سبک است؛ نصب آن نیازی به فروشگاه اپ ندارد. بعد از نصب، آیکون آن کنار بقیهٔ برنامه‌ها می‌آید و بدون نوار مرورگر باز می‌شود.</p>
+
+        <section class="doc-section">
+          <h2>اندروید — نصب PWA</h2>
+          <div class="doc-step">
+            <span class="num">۱</span>
+            <div class="body">
+              <strong>صفحه را در Chrome باز کنید</strong>
+              <span>اگر لینک را از پیام‌رسان باز کرده‌اید، اول آن را در Chrome باز کنید.</span>
+            </div>
+          </div>
+          <div class="doc-step">
+            <span class="num">۲</span>
+            <div class="body">
+              <strong>منوی سه‌نقطه را بزنید</strong>
+              <span>گزینهٔ «Install app» یا «Add to Home screen» را انتخاب کنید.</span>
+            </div>
+          </div>
+          <div class="doc-step">
+            <span class="num">۳</span>
+            <div class="body">
+              <strong>تأیید کنید</strong>
+              <span>آیکون اپ روی صفحهٔ اصلی اضافه می‌شود. یک بار آنلاین بازش کنید تا اطلاعات ذخیره شود.</span>
+            </div>
+          </div>
+          <div class="doc-actions">
+            <a class="btn btn-primary" href="index.html">باز کردن اپ</a>
+          </div>
+        </section>
+
+        <section class="doc-section">
+          <h2>اندروید — فایل APK</h2>
+          <p>اگر مدرسه فایل APK را در اختیار شما گذاشته است، می‌توانید آن را نصب کنید. APK فقط یک پوسته است و محتوا را از همین سایت می‌خواند؛ بنابراین به‌روزرسانی محتوا نیازی به نصب دوبارهٔ APK ندارد.</p>
+          <div class="doc-actions">
+            <a class="btn" href="apk/school-app.apk" download>دانلود APK</a>
+          </div>
+          <div class="doc-note">
+            اگر این دکمه فایل را پیدا نکرد، یعنی APK هنوز در پوشهٔ <span class="doc-code doc-code-inline">apk/</span> قرار نگرفته است. نسخهٔ PWA بدون APK هم کامل کار می‌کند.
+          </div>
+        </section>
+
+        <section class="doc-section">
+          <h2>آیفون و آیپد — افزودن به صفحهٔ اصلی</h2>
+          <div class="doc-step">
+            <span class="num">۱</span>
+            <div class="body">
+              <strong>در Safari باز کنید</strong>
+              <span>افزودن به صفحهٔ اصلی در مرورگرهای دیگر iOS در دسترس نیست.</span>
+            </div>
+          </div>
+          <div class="doc-step">
+            <span class="num">۲</span>
+            <div class="body">
+              <strong>دکمهٔ Share را بزنید</strong>
+              <span>مربع با فلش رو به بالا، در نوار پایین یا بالا.</span>
+            </div>
+          </div>
+          <div class="doc-step">
+            <span class="num">۳</span>
+            <div class="body">
+              <strong>«Add to Home Screen» را انتخاب کنید</strong>
+              <span>سپس «Add» را بزنید. اپ از آیکون جدید باز می‌شود.</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="doc-section">
+          <h2>کامپیوتر — Chrome یا Edge</h2>
+          <p>در نوار آدرس، آیکون نصب (مربع با فلش پایین یا علامت +) را بزنید. اپ در پنجرهٔ جداگانه باز می‌شود و مثل یک برنامهٔ معمولی قابل پین کردن است.</p>
+        </section>
+
+        <section class="doc-section">
+          <h2>آفلاین و به‌روزرسانی</h2>
+          <ul class="doc-list">
+            <li>اطلاعات کلاس بعد از اولین باز شدن آنلاین روی گوشی ذخیره می‌شود و در حالت آفلاین هم دیده می‌شود.</li>
+            <li>برای دیدن تغییرات جدید (مشق، امتحان، اعلان) باید گاهی آنلاین شوید. اپ هنگام باز شدن و هر ۱۵ دقیقه یک بار بررسی می‌کند.</li>
+            <li>فایل‌های منابع (تصویر و PDF) به‌صورت پیش‌فرض ذخیره نمی‌شوند؛ در صفحهٔ هر گروه می‌توانید دکمهٔ «ذخیره برای آفلاین» را بزنید.</li>
+            <li>اگر اپ را حذف کنید، نام و اطلاعات محلی هم پاک می‌شود. با نصب دوباره، نام و کلاس را دوباره انتخاب می‌کنید.</li>
+          </ul>
+        </section>
+
+        <section class="doc-section">
+          <h2>مشکلی پیش آمد؟</h2>
+          <ul class="doc-list">
+            <li>اگر صفحه سفید ماند، اتصال اینترنت را بررسی کنید و یک بار اپ را ببندید و باز کنید.</li>
+            <li>اگر اطلاعات قدیمی دیده می‌شود، از تنظیمات اپ «بررسی به‌روزرسانی» را بزنید.</li>
+            <li>اگر فایل PDF در اپ باز نشد، از دکمهٔ «باز کردن در مرورگر» استفاده کنید.</li>
+          </ul>
+        </section>
+      </div>
+
+      <footer class="app-footer">
+        <div>مدرسه من · راهنمای نصب</div>
+        <div class="footer-version">نسخهٔ اپ ۱.۰.۰</div>
+      </footer>
+    </div>
+  </div>
+
+</body>
+</html>

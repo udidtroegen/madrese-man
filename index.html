@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; img-src 'self' data: blob: https://archive.org https://*.archive.org; style-src 'self'; script-src 'self' 'wasm-unsafe-eval'; font-src 'self'; connect-src 'self' https://archive.org https://*.archive.org; worker-src 'self' blob:; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>مدرسه من</title>
+  <meta name="description" content="زنگ‌ها، مشق‌ها، امتحان‌ها و منابع کلاس — همیشه در دسترس">
+  <meta name="theme-color" content="#0f766e">
+  <meta name="color-scheme" content="light dark">
+
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="مدرسه من">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+
+  <div class="app-shell" id="appShell">
+    <header class="topbar" id="topbar" hidden>
+      <div class="topbar-inner">
+        <div class="brand">
+          <span class="brand-logo">
+            <img src="icons/icon.svg" alt="" width="22" height="22">
+          </span>
+          <span class="brand-text">
+            <span class="brand-name" id="brandName">مدرسه من</span>
+            <span class="brand-sub" id="brandSub"></span>
+          </span>
+        </div>
+        <div class="topbar-actions">
+          <button class="icon-btn" id="settingsBtn" type="button" aria-label="تنظیمات" title="تنظیمات"></button>
+        </div>
+      </div>
+    </header>
+
+    <div class="container">
+      <div id="bannerArea" role="status" aria-live="polite"></div>
+
+      <div class="home-head" id="homeHead" hidden>
+        <div>
+          <h1 class="greeting" id="greeting">سلام!</h1>
+          <div class="today-line">
+            <span id="todayIcon"></span>
+            <span id="todayLine"></span>
+          </div>
+        </div>
+        <span class="stale-chip" id="staleChip" hidden>
+          <span id="staleIcon"></span>
+          <span>اطلاعات قدیمی است</span>
+        </span>
+      </div>
+
+      <div class="loading-screen" id="loadingScreen">
+        <span class="spinner" aria-hidden="true"></span>
+        <span id="loadingText">در حال دریافت اطلاعات…</span>
+      </div>
+
+      <div id="fatalArea"></div>
+
+      <main id="blocks" hidden></main>
+
+      <footer class="app-footer" id="appFooter" hidden>
+        <div id="footerUpdated"></div>
+        <div class="footer-version" id="footerVersion"></div>
+      </footer>
+    </div>
+  </div>
+
+  <div class="onboard-screen" id="onboardScreen" hidden>
+    <div class="onboard-card">
+      <div class="onboard-logo">
+        <img src="icons/icon.svg" alt="" width="34" height="34">
+      </div>
+      <h1 class="onboard-title">به مدرسه من خوش آمدید</h1>
+      <p class="onboard-sub">برای شروع، نام و کلاس خود را مشخص کنید.</p>
+
+      <form id="onboardForm" novalidate>
+        <div class="form-grid">
+          <div class="field">
+            <label for="obFirst">نام</label>
+            <input class="input" id="obFirst" name="firstName" autocomplete="given-name" maxlength="30" required>
+          </div>
+          <div class="field">
+            <label for="obLast">نام خانوادگی</label>
+            <input class="input" id="obLast" name="lastName" autocomplete="family-name" maxlength="40" required>
+          </div>
+        </div>
+        <div class="field">
+          <label for="obGrade">پایه</label>
+          <select class="select" id="obGrade"></select>
+        </div>
+        <div class="field">
+          <label for="obClass">کلاس</label>
+          <select class="select" id="obClass"></select>
+        </div>
+
+        <div class="banner banner-error" id="obError" hidden>
+          <span class="banner-text" id="obErrorText"></span>
+        </div>
+
+        <button class="btn btn-primary btn-block" id="obSubmit" type="submit">شروع</button>
+      </form>
+
+      <p class="onboard-note">
+        نام شما فقط روی همین دستگاه ذخیره می‌شود و به هیچ سروری فرستاده نمی‌شود.
+      </p>
+    </div>
+  </div>
+
+  <noscript>
+    <div class="container">
+      <div class="fatal-card">
+        <h2>JavaScript لازم است</h2>
+        <p>برای دیدن اطلاعات کلاس، JavaScript را در مرورگر فعال کنید.</p>
+      </div>
+    </div>
+  </noscript>
+
+  <script src="core/dates.js"></script>
+  <script src="core/validate.js"></script>
+  <script src="core/blocks.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

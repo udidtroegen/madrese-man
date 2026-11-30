@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "classId": "8-1",
+  "dataVersion": 1,
+  "updatedAt": "2026-11-30T16:44:04+03:30",
+  "weekly": {
+    "sat": {
+      "bells": "default",
+      "periods": [
+        {
+          "slot": 1,
+          "subject": "farsi",
+          "teacher": ""
+        },
+        {
+          "slot": 2,
+          "subject": "social",
+          "teacher": ""
+        },
+        {
+          "slot": 3,
+          "subject": "kar",
+          "teacher": ""
+        },
+        {
+          "slot": 4,
+          "subject": "tafakor",
+          "teacher": ""
+        }
+      ]
+    },
+    "sun": {
+      "bells": "default",
+      "periods": [
+        {
+          "slot": 1,
+          "subject": "en",
+          "teacher": ""
+        },
+        {
+          "slot": 2,
+          "subject": "zist",
+          "teacher": ""
+        },
+        {
+          "slot": 3,
+          "subject": "math",
+          "teacher": ""
+        },
+        {
+          "slot": 4,
+          "subject": "quran",
+          "teacher": ""
+        }
+      ]
+    },
+    "mon": {
+      "bells": "default",
+      "periods": [
+        {
+          "slot": 1,
+          "subject": "sport",
+          "teacher": ""
+        },
+        {
+          "slot": 2,
+          "subject": "ejfdkgg",
+          "teacher": ""
+        },
+        {
+          "slot": 3,
+          "subject": "com",
+          "teacher": ""
+        },
+        {
+          "slot": 4,
+          "subject": "farsi",
+          "teacher": ""
+        }
+      ]
+    },
+    "wed": {
+      "bells": "default",
+      "periods": [
+        {
+          "slot": 1,
+          "subject": "arabic",
+          "teacher": ""
+        },
+        {
+          "slot": 2,
+          "subject": "math-2",
+          "teacher": ""
+        },
+        {
+          "slot": 3,
+          "subject": "fi",
+          "teacher": ""
+        },
+        {
+          "slot": 4,
+          "subject": "payam",
+          "teacher": ""
+        }
+      ]
+    },
+    "tue": {
+      "bells": "default",
+      "periods": [
+        {
+          "slot": 1,
+          "subject": "okl",
+          "teacher": ""
+        },
+        {
+          "slot": 2,
+          "subject": "chemi",
+          "teacher": ""
+        },
+        {
+          "slot": 3,
+          "subject": "math",
+          "teacher": ""
+        },
+        {
+          "slot": 4,
+          "subject": "art",
+          "teacher": ""
+        }
+      ]
+    }
+  },
+  "homework": [
+    {
+      "id": "hw-0001",
+      "subject": "math",
+      "title": "ریاضی وزارتی",
+      "details": "ریاضی : ثابت کنید چرا مجموع زوایای داخلی یک n ضلعی از این رابطه بدست میاید\" (n-2) × 180 \"",
+      "assigned": "2026-11-30",
+      "due": "2026-12-01"
+    },
+    {
+      "id": "hw-0002",
+      "subject": "quran",
+      "title": "قران",
+      "details": "قرآن : تکمیل درس ۵ جلسه اول",
+      "assigned": "2026-11-30",
+      "due": "2026-12-01"
+    }
+  ],
+  "exams": [
+    {
+      "id": "ex-0001",
+      "subject": "en",
+      "title": "سه امتحان زبان انگلیسی ",
+      "date": "2026-12-07",
+      "time": "08:00",
+      "topics": "از دو برگه کاربرگ اخر + فصل های اول کتاب"
+    }
+  ],
+  "announcements": [
+    {
+      "id": "an-0001",
+      "title": "فوری",
+      "body": "این برنامه توسط سلطان کاملی ساخته شده",
+      "date": "2026-11-30"
+    }
+  ],
+  "resources": [],
+  "statusOverrides": []
+}

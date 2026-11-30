@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": 13,
+  "updatedAt": "2026-11-30T16:44:04+03:30",
+  "school": {
+    "name": "دبیرستان دکتر خرمی"
+  },
+  "externalHosts": [
+    "archive.org"
+  ],
+  "calendar": {
+    "schoolDays": [
+      "sat",
+      "sun",
+      "mon",
+      "tue",
+      "wed"
+    ],
+    "holidays": [
+      {
+        "date": "2026-11-30",
+        "title": "تعطیل رسمی"
+      }
+    ]
+  },
+  "statusOverrides": [
+    {
+      "date": "2026-11-30",
+      "state": "closed",
+      "message": "تعطیلی به رزمایش جانفدا"
+    }
+  ],
+  "subjects": [
+    {
+      "id": "math",
+      "title": "ریاضی"
+    },
+    {
+      "id": "sci",
+      "title": "علوم تجربی"
+    },
+    {
+      "id": "fa",
+      "title": "فارسی"
+    },
+    {
+      "id": "en",
+      "title": "انگلیسی"
+    },
+    {
+      "id": "social",
+      "title": "مطالعات اجتماعی"
+    },
+    {
+      "id": "arabic",
+      "title": "عربی"
+    },
+    {
+      "id": "quran",
+      "title": "قرآن"
+    },
+    {
+      "id": "sport",
+      "title": "ورزش"
+    },
+    {
+      "id": "art",
+      "title": "هنر"
+    },
+    {
+      "id": "math-2",
+      "title": "ریاضی تکمیلی"
+    },
+    {
+      "id": "farsi",
+      "title": "ادبیات"
+    },
+    {
+      "id": "kar",
+      "title": "کار و فناوری"
+    },
+    {
+      "id": "tafakor",
+      "title": "تفکر"
+    },
+    {
+      "id": "okl",
+      "title": "روشنا"
+    },
+    {
+      "id": "zist",
+      "title": "زیست"
+    },
+    {
+      "id": "fi",
+      "title": "فیزیک"
+    },
+    {
+      "id": "chemi",
+      "title": "شیمی"
+    },
+    {
+      "id": "ejfdkgg",
+      "title": "مطالعات و فارسی چرخشی"
+    },
+    {
+      "id": "efrty",
+      "title": "فارسی و مطالعات چرخشی"
+    },
+    {
+      "id": "com",
+      "title": "کامپیوتر"
+    },
+    {
+      "id": "payam",
+      "title": "پیام های اسمانی"
+    }
+  ],
+  "bellSchedules": {
+    "default": [
+      {
+        "slot": 1,
+        "start": "08:00",
+        "end": "09:10"
+      },
+      {
+        "slot": 2,
+        "start": "09:35",
+        "end": "10:05"
+      },
+      {
+        "slot": 3,
+        "start": "10:20",
+        "end": "11:50"
+      },
+      {
+        "slot": 4,
+        "start": "00:20",
+        "end": "14:00"
+      }
+    ]
+  },
+  "grades": [
+    {
+      "id": "8",
+      "title": "پایهٔ هشتم",
+      "classes": [
+        {
+          "id": "8-1",
+          "title": "هشت یک",
+          "file": "8-1.json",
+          "version": 1
+        },
+        {
+          "id": "8-2",
+          "title": "هشت دو",
+          "file": "8-2.json",
+          "version": 1
+        },
+        {
+          "id": "8-3",
+          "title": "هشت سه",
+          "file": "8-3.json",
+          "version": 1
+        }
+      ]
+    }
+  ],
+  "layout": [
+    {
+      "id": "b1",
+      "type": "status",
+      "enabled": true
+    },
+    {
+      "id": "b2",
+      "type": "tomorrowBells",
+      "enabled": true,
+      "title": "زنگ‌های فردا",
+      "params": {
+        "showTeacher": true
+      }
+    },
+    {
+      "id": "b3",
+      "type": "homework",
+      "enabled": true,
+      "params": {
+        "maxItems": 10
+      }
+    },
+    {
+      "id": "b4",
+      "type": "exams",
+      "enabled": true
+    },
+    {
+      "id": "b5",
+      "type": "announcements",
+      "enabled": true,
+      "params": {
+        "maxItems": 5
+      }
+    },
+    {
+      "id": "b6",
+      "type": "resources",
+      "enabled": true,
+      "title": "فایل‌ها و منابع کلاس",
+      "params": {
+        "columns": 2
+      }
+    }
+  ],
+  "resources": [
+    {
+      "id": "rg-9001",
+      "title": "راهنمای مطالعهٔ پایهٔ هشتم",
+      "note": "مشترک بین همهٔ کلاس‌ها",
+      "order": 5,
+      "thumb": "https://archive.org/download/alicesadventures19033gut/19033-h/images/i001.jpg",
+      "items": [
+        {
+          "id": "rf-9001",
+          "title": "تصویر راهنمای مطالعه",
+          "kind": "image",
+          "url": "https://archive.org/download/alicesadventures19033gut/19033-h/images/i001.jpg",
+          "addedAt": "2026-11-20"
+        },
+        {
+          "id": "rf-9002",
+          "title": "درسنامهٔ نمونه (PDF)",
+          "kind": "pdf",
+          "sizeKB": 701,
+          "url": "https://archive.org/download/doorsofthenight35818gut/pg35818.pdf",
+          "addedAt": "2026-11-20"
+        }
+      ]
+    }
+  ]
+}

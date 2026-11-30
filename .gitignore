@@ -1,0 +1,28 @@
+# وابستگی‌ها
+node_modules/
+
+# فایل‌های موقت و سیستمی
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# پشتیبان‌های محلی پنل مدیریت (در صورت نیاز می‌توانید commit کنید)
+backups/
+!backups/.gitkeep
+
+# فایل‌های موقت پنل
+admin/_check.js
+
+# کلیدها و امضای APK
+*.jks
+*.keystore
+keystore.properties
+
+# خروجی APK (در GitHub Releases منتشر کنید)
+apk/*.apk
+docs/apk/*.apk
+
+# محیط توسعه
+.env
+.env.*
